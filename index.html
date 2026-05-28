@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travelista — Explore the World</title>
+  <meta name="description" content="Discover amazing destinations worldwide with exclusive tour packages, hotel deals, and flight bookings." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-icon">✈</div>
+      <span class="logo-text">Travelista</span>
+    </a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="packages.html">Packages</a></li>
+      <li><a href="booking.html">Book Now</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="tel:+18005551234" class="btn btn-outline"><i class="fas fa-phone"></i> Call Us</a>
+      <a href="booking.html" class="btn btn-accent"><i class="fas fa-paper-plane"></i> Book Now</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="container hero-content">
+    <span class="badge">✦ Trusted by 50,000+ Travelers</span>
+    <h1>Discover <span>Magical</span><br />Destinations</h1>
+    <p>Away from the monotonous life — explore breathtaking destinations with our curated tour packages, luxury hotels, and seamless booking experience.</p>
+    <div class="hero-btns">
+      <a href="packages.html" class="btn btn-accent"><i class="fas fa-compass"></i> Explore Packages</a>
+      <a href="booking.html" class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,0.5)"><i class="fas fa-play-circle"></i> Watch Video</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><span class="num" data-count="50000">50000+</span><span>Happy Travelers</span></div>
+      <div class="hero-stat"><span class="num" data-count="120">120+</span><span>Destinations</span></div>
+      <div class="hero-stat"><span class="num" data-count="15">15+</span><span>Years Experience</span></div>
+      <div class="hero-stat"><span class="num" data-count="98">98+</span><span>% Satisfaction</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SEARCH BAR ===== -->
+<div class="container" style="position:relative;z-index:10;">
+  <div class="hero-search fade-in">
+    <div class="search-tabs">
+      <button class="search-tab active"><i class="fas fa-plane"></i> Flights</button>
+      <button class="search-tab"><i class="fas fa-hotel"></i> Hotels</button>
+      <button class="search-tab"><i class="fas fa-umbrella-beach"></i> Holidays</button>
+    </div>
+    <div class="search-fields">
+      <div class="search-field">
+        <label>From</label>
+        <input type="text" placeholder="Mumbai, IN" />
+      </div>
+      <div class="search-field">
+        <label>To</label>
+        <input type="text" placeholder="Destination" />
+      </div>
+      <div class="search-field">
+        <label>Check-in</label>
+        <input type="date" />
+      </div>
+      <div class="search-field">
+        <label>Travelers</label>
+        <select>
+          <option>1 Adult</option>
+          <option>2 Adults</option>
+          <option>2 Adults, 1 Child</option>
+          <option>Family</option>
+        </select>
+      </div>
+      <div class="search-field">
+        <label>&nbsp;</label>
+        <button class="btn btn-primary" style="width:100%;justify-content:center;">
+          <i class="fas fa-search"></i> Search
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== POPULAR DESTINATIONS ===== -->
+<section class="section destinations" id="destinations">
+  <div class="container">
+    <div class="section-title fade-in">
+      <span class="badge">Popular</span>
+      <h2>Top <span>Destinations</span></h2>
+      <p>We all live in an age that belongs to the young at heart — explore the world's most stunning destinations.</p>
+    </div>
+    <div class="grid-3">
+      <div class="dest-card fade-in">
+        <div class="img-wrap">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" alt="Mountain River" loading="lazy" />
+          <div class="price-tag">From $150</div>
+        </div>
+        <div class="card-body">
+          <div class="country">Paraguay</div>
+          <h3>Mountain River</h3>
+          <div class="meta">
+            <span><i class="fas fa-clock"></i> 5 Days</span>
+            <span><i class="fas fa-users"></i> Max 12</span>
+            <span><i class="fas fa-mountain"></i> Adventure</span>
+          </div>
+        </div>
+        <div class="card-footer">
+          <div class="stars">★★★★☆ <span style="color:#777;font-size:.85rem">(48)</span></div>
+          <a href="booking.html" class="btn btn-primary" style="padding:8px 20px;font-size:.88rem">Book</a>
+        </div>
+      </div>
+
+      <div class="dest-card fade-in">
+        <div class="img-wrap">
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&q=80" alt="Dream City Paris" loading="lazy" />
+          <div class="price-tag">From $250</div>
+        </div>
+        <div class="card-body">
+          <div class="country">France</div>
+          <h3>Dream City — Paris</h3>
+          <div class="meta">
+            <span><i class="fas fa-clock"></i> 7 Days</span>
+            <span><i class="fas fa-users"></i> Max 20</span>
+            <span><i class="fas fa-city"></i> City</span>
+          </div>
+        </div>
+        <div class="card-footer">
+          <div class="stars">★★★★★ <span style="color:#777;font-size:.85rem">(112)</span></div>
+          <a href="booking.html" class="btn btn-primary" style="padding:8px 20px;font-size:.88rem">Book</a>
+        </div>
+      </div>
+
+      <div class="dest-card fade-in">
+        <div class="img-wrap">
+          <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=600&q=80" alt="Cloud Mountain Sri Lanka" loading="lazy" />
+          <div class="price-tag">From $350</div>
+        </div>
+        <div class="card-body">
+          <div class="country">Sri Lanka</div>
+          <h3>Cloud Mountain</h3>
+          <div class="meta">
+            <span><i class="fas fa-clock"></i> 10 Days</span>
+            <span><i class="fas fa-users"></i> Max 15</span>
+            <span><i class="fas fa-leaf"></i> Nature</span>
+          </div>
+        </div>
+        <div class="card-footer">
+          <div class="stars">★★★★★ <span style="color:#777;font-size:.85rem">(87)</span></div>
+          <a href="booking.html" class="btn btn-primary" style="padding:8px 20px;font-size:.88rem">Book</a>
+        </div>
+      </div>
+
+      <div class="dest-card fade-in">
+        <div class="img-wrap">
+          <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80" alt="Dubai" loading="lazy" />
+          <div class="price-tag">From $499</div>
+        </div>
+        <div class="card-body">
+          <div class="country">UAE</div>
+          <h3>Golden Dubai</h3>
+          <div class="meta">
+            <span><i class="fas fa-clock"></i> 6 Days</span>
+            <span><i class="fas fa-users"></i> Max 18</span>
+            <span><i class="fas fa-star"></i> Luxury</span>
+          </div>
+        </div>
+        <div class="card-footer">
+          <div class="stars">★★★★★ <span style="color:#777;font-size:.85rem">(203)</span></div>
+          <a href="booking.html" class="btn btn-primary" style="padding:8px 20px;font-size:.88rem">Book</a>
+        </div>
+      </div>
+
+      <div class="dest-card fade-in">
+        <div class="img-wrap">
+          <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&q=80" alt="Bali" loading="lazy" />
+          <div class="price-tag">From $199</div>
+        </div>
+        <div class="card-body">
+          <div class="country">Indonesia</div>
+          <h3>Bali Paradise</h3>
+          <div class="meta">
+            <span><i class="fas fa-clock"></i> 8 Days</span>
+            <span><i class="fas fa-users"></i> Max 16</span>
+            <span><i class="fas fa-umbrella-beach"></i> Beach</span>
+          </div>
+        </div>
+        <div class="card-footer">
+          <div class="stars">★★★★☆ <span style="color:#777;font-size:.85rem">(95)</span></div>
+          <a href="booking.html" class="btn btn-primary" style="padding:8px 20px;font-size:.88rem">Book</a>
+        </div>
+      </div>
+
+      <div class="dest-card fade-in">
+        <div class="img-wrap">
+          <img src="https://images.unsplash.com/photo-1531572753322-ad063cecc140?w=600&q=80" alt="Maldives" loading="lazy" />
+          <div class="price-tag">From $799</div>
+        </div>
+        <div class="card-body">
+          <div class="country">Maldives</div>
+          <h3>Ocean Serenity</h3>
+          <div class="meta">
+            <span><i class="fas fa-clock"></i> 5 Days</span>
+            <span><i class="fas fa-users"></i> Max 10</span>
+            <span><i class="fas fa-water"></i> Luxury</span>
+          </div>
+        </div>
+        <div class="card-footer">
+          <div class="stars">★★★★★ <span style="color:#777;font-size:.85rem">(67)</span></div>
+          <a href="booking.html" class="btn btn-primary" style="padding:8px 20px;font-size:.88rem">Book</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-32">
+      <a href="packages.html" class="btn btn-outline"><i class="fas fa-th-large"></i> View All Packages</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-title fade-in">
+      <span class="badge">What We Offer</span>
+      <h2>Other <span>Services</span> We Provide</h2>
+      <p>Beyond tours — we offer a complete travel experience from car rentals to food guides.</p>
+    </div>
+    <div class="grid-4">
+      <div class="service-card fade-in">
+        <div class="icon"><i class="fas fa-car"></i></div>
+        <h3>Rent a Car</h3>
+        <p>Explore at your own pace with our reliable fleet of vehicles at every destination.</p>
+      </div>
+      <div class="service-card fade-in">
+        <div class="icon"><i class="fas fa-ship"></i></div>
+        <h3>Cruise Booking</h3>
+        <p>Luxury cruise experiences across the world's most scenic ocean routes.</p>
+      </div>
+      <div class="service-card fade-in">
+        <div class="icon"><i class="fas fa-list-check"></i></div>
+        <h3>To Do List</h3>
+        <p>Curated activities and must-see attractions at every destination we cover.</p>
+      </div>
+      <div class="service-card fade-in">
+        <div class="icon"><i class="fas fa-utensils"></i></div>
+        <h3>Food & Dining</h3>
+        <p>Local culinary guides and restaurant recommendations for every traveler.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY US ===== -->
+<section class="section why-us" id="about">
+  <div class="container">
+    <div class="section-title fade-in">
+      <span class="badge" style="background:var(--accent)">Why Choose Us</span>
+      <h2>We Provide <span style="color:var(--accent)">Affordable</span> Prices</h2>
+      <p>Well-educated, passionate travel experts curate every package with care and value.</p>
+    </div>
+    <div class="grid-2" style="align-items:center;gap:64px;">
+      <div class="why-img fade-in">
+        <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=700&q=80" alt="Why choose us" />
+      </div>
+      <div class="why-grid fade-in">
+        <div class="feature-item">
+          <div class="f-icon"><i class="fas fa-tag"></i></div>
+          <div class="f-body">
+            <h4>Best Price Guarantee</h4>
+            <p>We match or beat any price — your perfect trip at the best possible value.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="f-icon"><i class="fas fa-shield-halved"></i></div>
+          <div class="f-body">
+            <h4>Safe & Secure</h4>
+            <p>Your bookings and payments are fully protected with industry-standard security.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="f-icon"><i class="fas fa-headset"></i></div>
+          <div class="f-body">
+            <h4>24/7 Support</h4>
+            <p>Our dedicated team is available around the clock wherever you travel.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="f-icon"><i class="fas fa-medal"></i></div>
+          <div class="f-body">
+            <h4>Award Winning</h4>
+            <p>Recognized globally for exceptional customer experience and travel quality.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA BANNER ===== -->
+<div class="cta-banner">
+  <div class="container">
+    <span class="badge" style="margin-bottom:16px;display:inline-block">Custom Package</span>
+    <h2>Didn't Find Your Package?<br/>We'll Create One for You.</h2>
+    <p>Tell us your dream destination and budget — our experts will craft a personalized itinerary just for you.</p>
+    <div class="btn-group">
+      <a href="booking.html" class="btn btn-accent"><i class="fas fa-paper-plane"></i> Request Custom Package</a>
+      <a href="tel:+18005551234" class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,0.5)"><i class="fas fa-phone"></i> +1 800 555 1234</a>
+    </div>
+  </div>
+</div>
+
+<!-- ===== GALLERY ===== -->
+<section class="section" id="gallery">
+  <div class="container">
+    <div class="section-title fade-in">
+      <span class="badge">Gallery</span>
+      <h2>Travel <span>Memories</span></h2>
+      <p>A glimpse of the breathtaking destinations and experiences we offer worldwide.</p>
+    </div>
+    <div class="gallery-grid fade-in">
+      <div class="gallery-item tall">
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" alt="Mountains" loading="lazy" />
+        <div class="overlay"><i class="fas fa-search-plus"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&q=80" alt="Paris" loading="lazy" />
+        <div class="overlay"><i class="fas fa-search-plus"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80" alt="Dubai" loading="lazy" />
+        <div class="overlay"><i class="fas fa-search-plus"></i></div>
+      </div>
+      <div class="gallery-item wide">
+        <img src="https://images.unsplash.com/photo-1531572753322-ad063cecc140?w=800&q=80" alt="Maldives" loading="lazy" />
+        <div class="overlay"><i class="fas fa-search-plus"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&q=80" alt="Bali" loading="lazy" />
+        <div class="overlay"><i class="fas fa-search-plus"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=600&q=80" alt="Sri Lanka" loading="lazy" />
+        <div class="overlay"><i class="fas fa-search-plus"></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close">&times;</button>
+  <button class="lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+  <img src="" alt="Gallery image" />
+  <button class="lightbox-next"><i class="fas fa-chevron-right"></i></button>
+</div>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="section testimonials" id="testimonials">
+  <div class="container">
+    <div class="section-title fade-in">
+      <span class="badge">Reviews</span>
+      <h2>What Our <span>Clients</span> Say</h2>
+      <p>Real experiences from real travelers who chose Travelista.</p>
+    </div>
+    <div class="testimonials-slider fade-in">
+      <div class="testimonials-track">
+        <div class="testimonial-card">
+          <div class="testimonial-inner">
+            <div class="quote-icon">"</div>
+            <p>An absolutely incredible experience from start to finish. Travelista handled every detail of our Bali trip with such professionalism. We'll definitely be booking again for our anniversary!</p>
+            <div class="reviewer">
+              <img src="https://i.pravatar.cc/100?img=47" alt="Harriet Maxwell" />
+              <div class="info">
+                <strong>Harriet Maxwell</strong>
+                <span>⭐⭐⭐⭐⭐ — Bali, Indonesia</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-inner">
+            <div class="quote-icon">"</div>
+            <p>I was skeptical at first, but the Paris package exceeded all expectations. The hotels, guided tours, and seamless transfers made it the best holiday of my life. Highly recommended!</p>
+            <div class="reviewer">
+              <img src="https://i.pravatar.cc/100?img=31" alt="Carolyn Craig" />
+              <div class="info">
+                <strong>Carolyn Craig</strong>
+                <span>⭐⭐⭐⭐⭐ — Paris, France</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-inner">
+            <div class="quote-icon">"</div>
+            <p>Booked the Maldives luxury package for our honeymoon and it was pure magic. The overwater bungalow, snorkeling, sunset dinners — everything was perfectly arranged. Thank you Travelista!</p>
+            <div class="reviewer">
+              <img src="https://i.pravatar.cc/100?img=12" alt="David & Priya Nair" />
+              <div class="info">
+                <strong>David & Priya Nair</strong>
+                <span>⭐⭐⭐⭐⭐ — Maldives</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slider-controls">
+      <button class="slider-btn prev"><i class="fas fa-chevron-left"></i></button>
+      <div class="slider-dots">
+        <button class="slider-dot active"></button>
+        <button class="slider-dot"></button>
+        <button class="slider-dot"></button>
+      </div>
+      <button class="slider-btn next"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== NEWSLETTER ===== -->
+<section class="section newsletter">
+  <div class="container">
+    <div class="newsletter-box fade-in">
+      <div class="nl-text">
+        <h3>Get Travel Deals & Inspiration</h3>
+        <p>Subscribe to our newsletter for exclusive offers and destination guides.</p>
+      </div>
+      <form class="nl-form" novalidate>
+        <input type="email" placeholder="Your email address" required />
+        <button type="submit" class="btn btn-accent">Subscribe</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" id="contact">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-row">
+          <div class="logo-icon" style="width:38px;height:38px;background:linear-gradient(135deg,var(--primary),var(--accent));border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;color:#fff;">✈</div>
+          <span style="font-family:var(--font-head);font-size:1.4rem;color:#fff;font-weight:700;">Travelista</span>
+        </div>
+        <p>The world has become so fast-paced. Let us be your trusted guide to meaningful travel experiences across the globe.</p>
+        <div class="footer-socials">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="booking.html">Book Now</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Top Destinations</h4>
+        <ul>
+          <li><a href="packages.html">Maldives</a></li>
+          <li><a href="packages.html">Bali, Indonesia</a></li>
+          <li><a href="packages.html">Paris, France</a></li>
+          <li><a href="packages.html">Dubai, UAE</a></li>
+          <li><a href="packages.html">Sri Lanka</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul class="footer-contact">
+          <li><span><i class="fas fa-map-marker-alt"></i></span><span>123 Travel Street, Mumbai, India 400001</span></li>
+          <li><span><i class="fas fa-phone"></i></span><span>+1 800 555 1234</span></li>
+          <li><span><i class="fas fa-envelope"></i></span><span>hello@travelista.com</span></li>
+          <li><span><i class="fas fa-clock"></i></span><span>Mon–Sat: 9AM – 7PM</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>© 2025 Travelista. All rights reserved. | Designed with ❤ for travelers worldwide.</p>
+    </div>
+  </div>
+</footer>
+
+<button class="scroll-top" id="scrollTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+<script src="js/main.js"></script>
+</body>
+</html>

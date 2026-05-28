@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Your Trip — Travelista</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar scrolled" id="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-icon">✈</div>
+      <span class="logo-text">Travelista</span>
+    </a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="packages.html">Packages</a></li>
+      <li><a href="booking.html" class="active">Book Now</a></li>
+      <li><a href="index.html#gallery">Gallery</a></li>
+      <li><a href="index.html#testimonials">Reviews</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="tel:+18005551234" class="btn btn-outline"><i class="fas fa-phone"></i> Call Us</a>
+      <a href="packages.html" class="btn btn-accent"><i class="fas fa-compass"></i> Packages</a>
+    </div>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- ===== PAGE HEADER ===== -->
+<div class="page-header">
+  <div class="container">
+    <h1>Book Your <span style="color:var(--accent)">Dream Trip</span></h1>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span>/</span>
+      <span>Booking</span>
+    </div>
+  </div>
+</div>
+
+<!-- ===== BOOKING SECTION ===== -->
+<section class="section booking-section">
+  <div class="container">
+    <div class="grid-2" style="align-items:start;gap:40px;">
+
+      <!-- LEFT: Form -->
+      <div>
+        <div class="booking-form-wrap fade-in">
+          <!-- Step Indicator -->
+          <div class="step-indicator">
+            <div class="step active">
+              <div class="step-wrap">
+                <div class="step-circle">1<span class="step-label">Details</span></div>
+              </div>
+              <div class="step-line"></div>
+            </div>
+            <div class="step">
+              <div class="step-wrap">
+                <div class="step-circle">2<span class="step-label">Package</span></div>
+              </div>
+              <div class="step-line"></div>
+            </div>
+            <div class="step">
+              <div class="step-wrap">
+                <div class="step-circle">3<span class="step-label">Payment</span></div>
+              </div>
+            </div>
+          </div>
+
+          <form id="bookingForm" novalidate>
+
+            <!-- ── STEP 1: Personal Info ── -->
+            <div class="form-step">
+              <p class="form-section-title"><i class="fas fa-user"></i> Personal Information</p>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label>First Name <span class="required">*</span></label>
+                  <input type="text" name="firstName" placeholder="John" autocomplete="given-name" />
+                  <span class="error-msg" data-error="firstName"></span>
+                </div>
+                <div class="form-group">
+                  <label>Last Name <span class="required">*</span></label>
+                  <input type="text" name="lastName" placeholder="Doe" autocomplete="family-name" />
+                  <span class="error-msg" data-error="lastName"></span>
+                </div>
+                <div class="form-group">
+                  <label>Email Address <span class="required">*</span></label>
+                  <input type="email" name="email" placeholder="john@example.com" autocomplete="email" />
+                  <span class="error-msg" data-error="email"></span>
+                </div>
+                <div class="form-group">
+                  <label>Phone Number <span class="required">*</span></label>
+                  <input type="tel" name="phone" placeholder="+91 98765 43210" autocomplete="tel" />
+                  <span class="error-msg" data-error="phone"></span>
+                </div>
+                <div class="form-group full">
+                  <label>Special Requests</label>
+                  <textarea name="requests" placeholder="Any dietary requirements, accessibility needs, or other preferences..."></textarea>
+                </div>
+              </div>
+              <div style="text-align:right">
+                <button type="button" class="btn btn-primary next-step">Next: Package Details <i class="fas fa-arrow-right"></i></button>
+              </div>
+            </div>
+
+            <!-- ── STEP 2: Trip Details ── -->
+            <div class="form-step" style="display:none">
+              <p class="form-section-title"><i class="fas fa-compass"></i> Trip Details</p>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label>Destination <span class="required">*</span></label>
+                  <select name="destination">
+                    <option value="">Select a destination</option>
+                    <option>Maldives</option>
+                    <option>Bali, Indonesia</option>
+                    <option>Paris, France</option>
+                    <option>Dubai, UAE</option>
+                    <option>Sri Lanka</option>
+                    <option>Nepal</option>
+                    <option>Singapore</option>
+                    <option>Thailand</option>
+                    <option>Paraguay</option>
+                    <option>Custom Destination</option>
+                  </select>
+                  <span class="error-msg" data-error="destination"></span>
+                </div>
+                <div class="form-group">
+                  <label>Package Type <span class="required">*</span></label>
+                  <select name="packageType">
+                    <option value="">Select package type</option>
+                    <option value="budget">Budget ($299–$449/person)</option>
+                    <option value="standard">Standard ($549–$699/person)</option>
+                    <option value="luxury">Luxury ($1,099–$1,299/person)</option>
+                    <option value="adventure">Adventure ($799/person)</option>
+                    <option value="family">Family ($749–$899/person)</option>
+                  </select>
+                  <span class="error-msg" data-error="packageType"></span>
+                </div>
+                <div class="form-group">
+                  <label>Check-in Date <span class="required">*</span></label>
+                  <input type="date" name="checkIn" />
+                  <span class="error-msg" data-error="checkIn"></span>
+                </div>
+                <div class="form-group">
+                  <label>Check-out Date <span class="required">*</span></label>
+                  <input type="date" name="checkOut" />
+                  <span class="error-msg" data-error="checkOut"></span>
+                </div>
+                <div class="form-group">
+                  <label>Number of Travelers <span class="required">*</span></label>
+                  <input type="number" name="travelers" min="1" max="20" value="2" />
+                  <span class="error-msg" data-error="travelers"></span>
+                </div>
+                <div class="form-group">
+                  <label>Room Type</label>
+                  <select name="roomType">
+                    <option>Standard Room</option>
+                    <option>Deluxe Room</option>
+                    <option>Suite</option>
+                    <option>Villa / Bungalow</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Price Summary -->
+              <div class="price-summary">
+                <h4 style="margin-bottom:14px;font-size:1rem;color:var(--dark)"><i class="fas fa-receipt"></i> Price Summary</h4>
+                <div class="price-row" data-price-key="base"><span>Base price (per person/night)</span><span class="price-val">—</span></div>
+                <div class="price-row" data-price-key="travelers"><span>Travelers</span><span class="price-val">2</span></div>
+                <div class="price-row" data-price-key="nights"><span>Nights</span><span class="price-val">1</span></div>
+                <div class="price-row" data-price-key="subtotal"><span>Subtotal</span><span class="price-val">—</span></div>
+                <div class="price-row" data-price-key="tax"><span>Taxes & Fees (12%)</span><span class="price-val">—</span></div>
+                <div class="price-row total" data-price-key="total"><span>Total</span><span class="price-val">—</span></div>
+              </div>
+
+              <div style="display:flex;gap:12px;justify-content:space-between">
+                <button type="button" class="btn btn-outline prev-step"><i class="fas fa-arrow-left"></i> Back</button>
+                <button type="button" class="btn btn-primary next-step">Next: Payment <i class="fas fa-arrow-right"></i></button>
+              </div>
+            </div>
+
+            <!-- ── STEP 3: Payment ── -->
+            <div class="form-step" style="display:none">
+              <p class="form-section-title"><i class="fas fa-credit-card"></i> Payment Details</p>
+              <div class="form-grid">
+                <div class="form-group full">
+                  <label>Cardholder Name <span class="required">*</span></label>
+                  <input type="text" name="cardName" placeholder="John Doe" autocomplete="cc-name" />
+                  <span class="error-msg" data-error="cardName"></span>
+                </div>
+                <div class="form-group full">
+                  <label>Card Number <span class="required">*</span></label>
+                  <input type="text" name="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19" autocomplete="cc-number" />
+                  <span class="error-msg" data-error="cardNumber"></span>
+                </div>
+                <div class="form-group">
+                  <label>Expiry Date <span class="required">*</span></label>
+                  <input type="text" name="expiry" placeholder="MM/YY" maxlength="5" autocomplete="cc-exp" />
+                  <span class="error-msg" data-error="expiry"></span>
+                </div>
+                <div class="form-group">
+                  <label>CVV <span class="required">*</span></label>
+                  <input type="text" name="cvv" placeholder="123" maxlength="4" autocomplete="cc-csc" />
+                  <span class="error-msg" data-error="cvv"></span>
+                </div>
+              </div>
+
+              <div class="price-summary">
+                <div class="price-row total" data-price-key="total">
+                  <span><strong>Amount to be charged</strong></span>
+                  <span class="price-val" style="color:var(--primary);font-size:1.2rem">—</span>
+                </div>
+              </div>
+
+              <div style="display:flex;gap:12px;justify-content:space-between;align-items:center">
+                <button type="button" class="btn btn-outline prev-step"><i class="fas fa-arrow-left"></i> Back</button>
+                <div style="display:flex;align-items:center;gap:10px">
+                  <span style="font-size:.82rem;color:var(--text-light)"><i class="fas fa-lock"></i> Secure SSL</span>
+                  <button type="submit" class="btn btn-accent"><i class="fas fa-paper-plane"></i> Confirm Booking</button>
+                </div>
+              </div>
+            </div>
+
+          </form>
+
+          <!-- Success Message -->
+          <div class="booking-success">
+            <div class="icon">🎉</div>
+            <h3>Booking Confirmed!</h3>
+            <p>Your trip has been successfully booked. You'll receive a confirmation email with full itinerary details shortly. Get ready for an amazing adventure!</p>
+            <div class="mt-24">
+              <a href="index.html" class="btn btn-primary"><i class="fas fa-home"></i> Back to Home</a>
+              <a href="packages.html" class="btn btn-outline" style="margin-left:12px">Browse More Packages</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- RIGHT: Info sidebar -->
+      <div class="fade-in">
+        <!-- Trust badges -->
+        <div style="background:var(--white);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow);margin-bottom:24px;">
+          <h3 style="font-size:1.1rem;margin-bottom:18px;color:var(--dark)">Why Book With Us?</h3>
+          <div style="display:flex;flex-direction:column;gap:16px;">
+            <div style="display:flex;gap:14px;align-items:center">
+              <div style="width:44px;height:44px;border-radius:10px;background:rgba(10,110,189,.1);display:flex;align-items:center;justify-content:center;color:var(--primary);font-size:1.1rem;flex-shrink:0"><i class="fas fa-shield-halved"></i></div>
+              <div><strong style="display:block;color:var(--dark)">Secure Payments</strong><span style="font-size:.88rem;color:var(--text-light)">256-bit SSL encryption on all transactions</span></div>
+            </div>
+            <div style="display:flex;gap:14px;align-items:center">
+              <div style="width:44px;height:44px;border-radius:10px;background:rgba(10,110,189,.1);display:flex;align-items:center;justify-content:center;color:var(--primary);font-size:1.1rem;flex-shrink:0"><i class="fas fa-undo"></i></div>
+              <div><strong style="display:block;color:var(--dark)">Free Cancellation</strong><span style="font-size:.88rem;color:var(--text-light)">Cancel up to 48 hours before departure</span></div>
+            </div>
+            <div style="display:flex;gap:14px;align-items:center">
+              <div style="width:44px;height:44px;border-radius:10px;background:rgba(10,110,189,.1);display:flex;align-items:center;justify-content:center;color:var(--primary);font-size:1.1rem;flex-shrink:0"><i class="fas fa-headset"></i></div>
+              <div><strong style="display:block;color:var(--dark)">24/7 Support</strong><span style="font-size:.88rem;color:var(--text-light)">Our team is available at any time, anywhere</span></div>
+            </div>
+            <div style="display:flex;gap:14px;align-items:center">
+              <div style="width:44px;height:44px;border-radius:10px;background:rgba(10,110,189,.1);display:flex;align-items:center;justify-content:center;color:var(--primary);font-size:1.1rem;flex-shrink:0"><i class="fas fa-tag"></i></div>
+              <div><strong style="display:block;color:var(--dark)">Best Price Guarantee</strong><span style="font-size:.88rem;color:var(--text-light)">We'll match any lower price you find</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured destination -->
+        <div style="border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);position:relative;">
+          <img src="https://images.unsplash.com/photo-1531572753322-ad063cecc140?w=600&q=80" alt="Maldives" style="width:100%;height:220px;object-fit:cover" />
+          <div style="padding:22px;background:var(--white)">
+            <span class="badge" style="margin-bottom:10px;display:inline-block">Featured Deal</span>
+            <h3 style="margin-bottom:8px">Maldives Overwater Suite</h3>
+            <p style="color:var(--text-light);font-size:.93rem;margin-bottom:16px">Limited time offer — save $500 on our signature Maldives package this season.</p>
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div>
+                <span style="text-decoration:line-through;color:var(--text-light);font-size:.9rem">$1,800</span>
+                <span style="font-family:var(--font-head);font-size:1.6rem;color:var(--primary);font-weight:700;display:block">$1,299</span>
+              </div>
+              <a href="#" onclick="document.querySelector('[name=destination]').value='Maldives';document.querySelector('[name=packageType]').value='luxury';" class="btn btn-primary" style="font-size:.88rem">Select</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact card -->
+        <div style="background:linear-gradient(135deg,var(--primary),var(--dark2));border-radius:var(--radius);padding:28px;margin-top:24px;color:#fff;">
+          <h4 style="color:#fff;margin-bottom:10px"><i class="fas fa-phone"></i> Need Help Booking?</h4>
+          <p style="color:rgba(255,255,255,.78);font-size:.93rem;margin-bottom:18px">Our travel experts are ready to help you plan the perfect trip.</p>
+          <a href="tel:+18005551234" class="btn btn-accent" style="width:100%;justify-content:center;"><i class="fas fa-phone"></i> +1 800 555 1234</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="section testimonials">
+  <div class="container">
+    <div class="section-title fade-in">
+      <span class="badge">Reviews</span>
+      <h2>Trusted by <span>Thousands</span></h2>
+    </div>
+    <div class="testimonials-slider fade-in">
+      <div class="testimonials-track">
+        <div class="testimonial-card">
+          <div class="testimonial-inner">
+            <div class="quote-icon">"</div>
+            <p>Booking with Travelista was the easiest and most stress-free experience I've had. Everything was perfectly organized from airport pickup to hotel check-out.</p>
+            <div class="reviewer">
+              <img src="https://i.pravatar.cc/100?img=47" alt="Harriet Maxwell" />
+              <div class="info">
+                <strong>Harriet Maxwell</strong>
+                <span>⭐⭐⭐⭐⭐ — Bali Trip</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-inner">
+            <div class="quote-icon">"</div>
+            <p>The multi-step booking form is so easy to use, and I received my confirmation instantly. Will definitely recommend Travelista to all my friends and family!</p>
+            <div class="reviewer">
+              <img src="https://i.pravatar.cc/100?img=25" alt="Raj Patel" />
+              <div class="info">
+                <strong>Raj Patel</strong>
+                <span>⭐⭐⭐⭐⭐ — Dubai Package</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slider-controls">
+      <button class="slider-btn prev"><i class="fas fa-chevron-left"></i></button>
+      <div class="slider-dots">
+        <button class="slider-dot active"></button>
+        <button class="slider-dot"></button>
+      </div>
+      <button class="slider-btn next"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-row">
+          <div class="logo-icon" style="width:38px;height:38px;background:linear-gradient(135deg,var(--primary),var(--accent));border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;color:#fff;">✈</div>
+          <span style="font-family:var(--font-head);font-size:1.4rem;color:#fff;font-weight:700;">Travelista</span>
+        </div>
+        <p>Your trusted travel partner for over 15 years. Creating magical journeys worldwide.</p>
+        <div class="footer-socials">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="booking.html">Book Now</a></li>
+          <li><a href="index.html#gallery">Gallery</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Top Destinations</h4>
+        <ul>
+          <li><a href="#">Maldives</a></li>
+          <li><a href="#">Bali</a></li>
+          <li><a href="#">Paris</a></li>
+          <li><a href="#">Dubai</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul class="footer-contact">
+          <li><span><i class="fas fa-phone"></i></span><span>+1 800 555 1234</span></li>
+          <li><span><i class="fas fa-envelope"></i></span><span>hello@travelista.com</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Travelista. All rights reserved.</p>
+  </div>
+</footer>
+
+<button class="scroll-top" id="scrollTop"><i class="fas fa-arrow-up"></i></button>
+<script src="js/main.js"></script>
+<script src="js/booking.js"></script>
+</body>
+</html>

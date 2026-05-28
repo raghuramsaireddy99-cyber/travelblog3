@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tour Packages — Travelista</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar scrolled" id="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-icon">✈</div>
+      <span class="logo-text">Travelista</span>
+    </a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="packages.html" class="active">Packages</a></li>
+      <li><a href="booking.html">Book Now</a></li>
+      <li><a href="index.html#gallery">Gallery</a></li>
+      <li><a href="index.html#testimonials">Reviews</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="tel:+18005551234" class="btn btn-outline"><i class="fas fa-phone"></i> Call Us</a>
+      <a href="booking.html" class="btn btn-accent"><i class="fas fa-paper-plane"></i> Book Now</a>
+    </div>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- ===== PAGE HEADER ===== -->
+<div class="page-header">
+  <div class="container">
+    <h1>Our Tour <span style="color:var(--accent)">Packages</span></h1>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span>/</span>
+      <span>Packages</span>
+    </div>
+  </div>
+</div>
+
+<!-- ===== PACKAGES ===== -->
+<section class="section">
+  <div class="container">
+    <div class="package-tabs fade-in">
+      <button class="pkg-tab active" data-filter="all">All Packages</button>
+      <button class="pkg-tab" data-filter="budget">Budget</button>
+      <button class="pkg-tab" data-filter="standard">Standard</button>
+      <button class="pkg-tab" data-filter="luxury">Luxury</button>
+      <button class="pkg-tab" data-filter="adventure">Adventure</button>
+      <button class="pkg-tab" data-filter="family">Family</button>
+    </div>
+
+    <div class="grid-3">
+      <!-- Budget Packages -->
+      <div class="pkg-card fade-in" data-type="budget">
+        <div class="pkg-img">
+          <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=600&q=80" alt="Sri Lanka Budget" loading="lazy" />
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-meta">
+            <span><i class="fas fa-clock"></i> 7 Days</span>
+            <span><i class="fas fa-users"></i> Max 20</span>
+            <span><i class="fas fa-map-marker-alt"></i> Sri Lanka</span>
+          </div>
+          <h3>Sri Lanka Discovery</h3>
+          <p>Explore ancient temples, tea plantations, and pristine beaches at an unbeatable value.</p>
+        </div>
+        <div class="pkg-footer">
+          <div class="pkg-price">
+            <div class="old">$450</div>
+            <div><span class="current">$299</span> <span class="per">/person</span></div>
+          </div>
+          <a href="booking.html" class="btn btn-primary">Book Now</a>
+        </div>
+      </div>
+
+      <div class="pkg-card fade-in" data-type="budget">
+        <div class="pkg-img">
+          <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=600&q=80" alt="Nepal Trek" loading="lazy" />
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-meta">
+            <span><i class="fas fa-clock"></i> 10 Days</span>
+            <span><i class="fas fa-users"></i> Max 12</span>
+            <span><i class="fas fa-map-marker-alt"></i> Nepal</span>
+          </div>
+          <h3>Nepal Himalaya Trek</h3>
+          <p>The ultimate budget adventure — trek through the world's most iconic mountain range.</p>
+        </div>
+        <div class="pkg-footer">
+          <div class="pkg-price">
+            <div class="old">$550</div>
+            <div><span class="current">$349</span> <span class="per">/person</span></div>
+          </div>
+          <a href="booking.html" class="btn btn-primary">Book Now</a>
+        </div>
+      </div>
+
+      <!-- Standard Packages -->
+      <div class="pkg-card featured fade-in" data-type="standard">
+        <span class="featured-badge">Most Popular</span>
+        <div class="pkg-img">
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&q=80" alt="Paris Standard" loading="lazy" />
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-meta">
+            <span><i class="fas fa-clock"></i> 7 Days</span>
+            <span><i class="fas fa-users"></i> Max 16</span>
+            <span><i class="fas fa-map-marker-alt"></i> France</span>
+          </div>
+          <h3>Paris Romance Tour</h3>
+          <p>Eiffel Tower, Louvre, Seine River cruise — the complete Parisian experience for couples.</p>
+        </div>
+        <div class="pkg-footer">
+          <div class="pkg-price">
+            <div class="old">$850</div>
+            <div><span class="current">$599</span> <span class="per">/person</span></div>
+          </div>
+          <a href="booking.html" class="btn btn-primary">Book Now</a>
+        </div>
+      </div>
+
+      <div class="pkg-card fade-in" data-type="standard">
+        <div class="pkg-img">
+          <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&q=80" alt="Bali Standard" loading="lazy" />
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-meta">
+            <span><i class="fas fa-clock"></i> 8 Days</span>
+            <span><i class="fas fa-users"></i> Max 18</span>
+            <span><i class="fas fa-map-marker-alt"></i> Indonesia</span>
+          </div>
+          <h3>Bali Cultural Retreat</h3>
+          <p>Temples, rice terraces, spa retreats, and sunset views over the Indian Ocean.</p>
+        </div>
+        <div class="pkg-footer">
+          <div class="pkg-price">
+            <div class="old">$749</div>
+            <div><span class="current">$549</span> <span class="per">/person</span></div>
+          </div>
+          <a href="booking.html" class="btn btn-primary">Book Now</a>
+        </div>
+      </div>
+
+      <!-- Luxury Packages -->
+      <div class="pkg-card fade-in" data-type="luxury">
+        <div class="pkg-img">
+          <img src="https://images.unsplash.com/photo-1531572753322-ad063cecc140?w=600&q=80" alt="Maldives Luxury" loading="lazy" />
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-meta">
+            <span><i class="fas fa-clock"></i> 6 Days</span>
+            <span><i class="fas fa-users"></i> Max 8</span>
+            <span><i class="fas fa-map-marker-alt"></i> Maldives</span>
+          </div>
+          <h3>Maldives Overwater Suite</h3>
+          <p>Private overwater bungalows, butler service, submarine diving, and sunset cruises.</p>
+        </div>
+        <div class="pkg-footer">
+          <div class="pkg-price">
+            <div class="old">$1,800</div>
+            <div><span class="current">$1,299</span> <span class="per">/person</span></div>
+          </div>
+          <a href="booking.html" class="btn btn-primary">Book Now</a>
+        </div>
+      </div>
+
+      <div class="pkg-card fade-in" data-type="luxury">
+        <div class="pkg-img">
+          <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80" alt="Dubai Luxury" loading="lazy" />
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-meta">
+            <span><i class="fas fa-clock"></i> 5 Days</span>
+            <span><i class="fas fa-users"></i> Max 12</span>
+            <span><i class="fas fa-map-marker-alt"></i> UAE</span>
+          </div>
+          <h3>Dubai Opulence</h3>
+          <p>Burj Khalifa, desert safari, private yacht, and 5-star dining in the City of Gold.</p>
+        </div>
+        <div class="pkg-footer">
+          <div class="pkg-price">
+            <div class="old">$1,500</div>
+            <div><span class="current">$1,099</span> <span class="per">/person</span></div>
+          </div>
+          <a href="booking.html" class="btn btn-primary">Book Now</a>
+        </div>
+      </div>
+
+      <!-- Adventure Packages -->
+      <div class="pkg-card fade-in" data-type="adventure">
+        <div class="pkg-img">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" alt="Mountain Adventure" loading="lazy" />
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-meta">
+            <span><i class="fas fa-clock"></i> 12 Days</span>
+            <span><i class="fas fa-users"></i> Max 10</span>
+            <span><i class="fas fa-map-marker-alt"></i> Paraguay</span>
+          </div>
+          <h3>Mountain River Expedition</h3>
+          <p>Rafting, zip-lining, camping under stars, and exploring pristine mountain rivers.</p>
+        </div>
+        <div class="pkg-footer">
+          <div class="pkg-price">
+            <div class="old">$1,100</div>
+            <div><span class="current">$799</span> <span class="per">/person</span></div>
+          </div>
+          <a href="booking.html" class="btn btn-primary">Book Now</a>
+        </div>
+      </div>
+
+      <!-- Family Packages -->
+      <div class="pkg-card fade-in" data-type="family">
+        <div class="pkg-img">
+          <img src="https://images.unsplash.com/photo-1488085061387-422e29b40080?w=600&q=80" alt="Singapore Family" loading="lazy" />
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-meta">
+            <span><i class="fas fa-clock"></i> 7 Days</span>
+            <span><i class="fas fa-users"></i> Family</span>
+            <span><i class="fas fa-map-marker-alt"></i> Singapore</span>
+          </div>
+          <h3>Singapore Family Fun</h3>
+          <p>Universal Studios, Gardens by the Bay, Night Safari, and kid-friendly adventures.</p>
+        </div>
+        <div class="pkg-footer">
+          <div class="pkg-price">
+            <div class="old">$1,200</div>
+            <div><span class="current">$899</span> <span class="per">/person</span></div>
+          </div>
+          <a href="booking.html" class="btn btn-primary">Book Now</a>
+        </div>
+      </div>
+
+      <div class="pkg-card fade-in" data-type="family">
+        <div class="pkg-img">
+          <img src="https://images.unsplash.com/photo-1463936575829-25148e1db1b8?w=600&q=80" alt="Thailand Family" loading="lazy" />
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-meta">
+            <span><i class="fas fa-clock"></i> 9 Days</span>
+            <span><i class="fas fa-users"></i> Family</span>
+            <span><i class="fas fa-map-marker-alt"></i> Thailand</span>
+          </div>
+          <h3>Thailand Family Explorer</h3>
+          <p>Elephant sanctuaries, beach islands, Thai cooking classes, and temple visits.</p>
+        </div>
+        <div class="pkg-footer">
+          <div class="pkg-price">
+            <div class="old">$1,050</div>
+            <div><span class="current">$749</span> <span class="per">/person</span></div>
+          </div>
+          <a href="booking.html" class="btn btn-primary">Book Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<div class="cta-banner">
+  <div class="container">
+    <h2>Ready to Start Your Adventure?</h2>
+    <p>Book any package today and get a free travel insurance upgrade worth $120.</p>
+    <div class="btn-group">
+      <a href="booking.html" class="btn btn-accent"><i class="fas fa-paper-plane"></i> Book a Package</a>
+      <a href="index.html#contact" class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,0.5)">Contact Us</a>
+    </div>
+  </div>
+</div>
+
+<!-- ===== NEWSLETTER ===== -->
+<section class="section newsletter">
+  <div class="container">
+    <div class="newsletter-box fade-in">
+      <div class="nl-text">
+        <h3>Get Travel Deals & Inspiration</h3>
+        <p>Subscribe for exclusive offers and last-minute deals.</p>
+      </div>
+      <form class="nl-form" novalidate>
+        <input type="email" placeholder="Your email address" required />
+        <button type="submit" class="btn btn-accent">Subscribe</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-row">
+          <div class="logo-icon" style="width:38px;height:38px;background:linear-gradient(135deg,var(--primary),var(--accent));border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;color:#fff;">✈</div>
+          <span style="font-family:var(--font-head);font-size:1.4rem;color:#fff;font-weight:700;">Travelista</span>
+        </div>
+        <p>Your trusted travel partner for over 15 years. Creating magical journeys worldwide.</p>
+        <div class="footer-socials">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="booking.html">Book Now</a></li>
+          <li><a href="index.html#gallery">Gallery</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Package Types</h4>
+        <ul>
+          <li><a href="#">Budget Tours</a></li>
+          <li><a href="#">Luxury Escapes</a></li>
+          <li><a href="#">Family Packages</a></li>
+          <li><a href="#">Adventure Tours</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul class="footer-contact">
+          <li><span><i class="fas fa-phone"></i></span><span>+1 800 555 1234</span></li>
+          <li><span><i class="fas fa-envelope"></i></span><span>hello@travelista.com</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Travelista. All rights reserved.</p>
+  </div>
+</footer>
+
+<button class="scroll-top" id="scrollTop"><i class="fas fa-arrow-up"></i></button>
+<script src="js/main.js"></script>
+</body>
+</html>
